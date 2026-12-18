@@ -2,7 +2,7 @@ const nodemailer = require("nodemailer");
 
 
 
-// sending Emai and Password To Email
+// sending Emai and  
 
 const transporter = nodemailer.createTransport({
   service: "gmail",
